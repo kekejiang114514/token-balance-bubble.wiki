@@ -4,11 +4,11 @@
 
 支持 **DeepSeek**、**硅基流动**、**Moonshot**、**OpenRouter**、**OpenAI**，以及任意 OpenAI 兼容的自定义接口。
 
-> 当前版本 **v1.10** ｜ 包名 `com.coco.balancebubble` ｜ 以 Android 10（API 29）为目标，实测环境也是 Android 10
+> 当前版本 **v1.10.1** ｜ 包名 `com.coco.balancebubble` ｜ 以 Android 10（API 29）为目标，实测环境也是 Android 10
 
 ## 快速开始
 
-1. 到 [Releases 页面](https://github.com/kekejiang114514/token-balance-bubble/releases) 下载最新的 `balance-bubble-1.10.apk`
+1. 到 [Releases 页面](https://github.com/kekejiang114514/token-balance-bubble/releases) 下载最新的 `balance-bubble-1.10.1.apk`
 2. 安装并打开，在「选择服务商」里挑一家
 3. 把 API Key 粘进「填 API Key」，点「测试连接」确认能读到余额
 4. 点「保存并显示气泡」，授权「显示在其他应用上层」
